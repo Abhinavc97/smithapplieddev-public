@@ -24,7 +24,7 @@ export default function HeroSection() {
           Revolutionizing Emergency Safety
         </h1>
         <p className="text-xl md:text-2xl max-w-2xl mb-8 text-gray-300">
-          Introducing the world's first <strong>passively cooled</strong> emergency showers and cabinets.
+          Introducing the {`world's`} first <strong>passively cooled</strong> emergency showers and cabinets.
         </p>
         
         <div className="flex gap-4">
