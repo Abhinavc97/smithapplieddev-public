@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link'
 
 export default function ProductPage() {
   const [selectedImage, setSelectedImage] = useState(0);
@@ -30,11 +31,11 @@ export default function ProductPage() {
       <div className="bg-black px-6 py-4 border-b border-gray-800">
         <nav className="max-w-7xl mx-auto">
           <ol className="flex items-center space-x-2 text-sm text-gray-300">
-            <li><a href="/" className="hover:text-blue-400 transition">Home</a></li>
+            <li><Link href="/" className="hover:text-blue-400 transition">Home</Link></li>
             <li className="text-gray-500">»</li>
-            <li><a href="/products" className="hover:text-blue-400 transition">Products</a></li>
+            <li><Link href="/products" className="hover:text-blue-400 transition">Products</Link></li>
             <li className="text-gray-500">»</li>
-            <li><a href="/products/emergency-showers" className="hover:text-blue-400 transition">Emergency Showers</a></li>
+            <li><Link href="/products/emergency-showers" className="hover:text-blue-400 transition">Emergency Showers</Link></li>
             <li className="text-gray-500">»</li>
             <li className="text-blue-400">Passive Cooled Safety Tank Shower</li>
           </ol>
@@ -48,7 +49,7 @@ export default function ProductPage() {
           {/* Left Column - Images */}
           <div className="space-y-6">
             {/* Main Image */}
-            <div className="bg-white rounded-lg p-8 aspect-square flex items-center justify-center">
+            <div className="bg-gray-900 rounded-lg p-8 aspect-square flex items-center justify-center">
               <img
                 src={productImages[selectedImage]}
                 alt="Passive Cooled Safety Tank Shower"
@@ -157,16 +158,16 @@ export default function ProductPage() {
                       <li><strong>Flow Rate:</strong> 20 GPM (76 L/min)</li>
                       <li><strong>Tank Capacity:</strong> 300 gallons (1,136 L)</li>
                       <li><strong>Operating Pressure:</strong> 30 PSI (2.1 bar)</li>
-                      <li><strong>Inlet Size:</strong> 1.5" NPT</li>
-                      <li><strong>Drain Size:</strong> 3" NPT</li>
+                      <li><strong>Inlet Size:</strong> 1.5 inch NPT</li>
+                      <li><strong>Drain Size:</strong> 3 inch NPT</li>
                     </ul>
                   </div>
                   <div>
                     <h4 className="font-semibold text-blue-400 mb-3">Physical Dimensions</h4>
                     <ul className="space-y-2 text-gray-300">
-                      <li><strong>Height:</strong> 96" (244 cm)</li>
-                      <li><strong>Width:</strong> 48" (122 cm)</li>
-                      <li><strong>Depth:</strong> 36" (91 cm)</li>
+                      <li><strong>Height:</strong> 96 inch (244 cm)</li>
+                      <li><strong>Width:</strong> 48 inch (122 cm)</li>
+                      <li><strong>Depth:</strong> 36 inch (91 cm)</li>
                       <li><strong>Weight:</strong> 2,400 lbs (1,089 kg) filled</li>
                     </ul>
                   </div>
