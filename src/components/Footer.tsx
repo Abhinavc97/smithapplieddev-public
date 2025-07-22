@@ -66,7 +66,7 @@ export default function Footer() {
     <footer className="bg-gray-600 text-white">
       {/* Main Footer Content */}
       <div className="max-w-7xl mx-auto px-6 py-12">
-        {/* Company Logo/Branding */}
+        
         <div className="mb-8">
           <div className="flex items-center space-x-2">
             <Link href="/">
