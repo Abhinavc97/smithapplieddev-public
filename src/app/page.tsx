@@ -14,7 +14,7 @@ export default function Home() {
       <ZeroBeliefOrbit />
       <ProductTiles />
       <ClientMarquee />
-      <CoolingTech />
+      {/* <CoolingTech /> */}
       <AboutPreview />
     </main>
   );

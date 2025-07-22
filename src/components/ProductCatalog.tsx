@@ -56,7 +56,7 @@ export default function ProductCatalog() {
         <h1 className="text-3xl md:text-4xl font-bold tracking-tight text-white">
           Discover Our Range
         </h1>
-        <div className="mt-4 h-1 w-24 bg-blue-600 rounded-full" />
+        <div className="mt-4 h-2 w-24 bg-blue-600" />
         <p className="text-md mt-4 text-gray-300">
             Beat the competition with our safety equipment, distinguished by its breakthrough tech and assembly-friendliness.
           </p>

@@ -14,8 +14,9 @@ const clients = [
 export default function ClientMarquee() {
   return (
     <section className="py-16 px-6 bg-white text-center">
-      <h2 className="text-3xl md:text-4xl text-black font-bold mb-10">
-        Clients who Place their Trust in Us
+       <div className="mt-4 h-2 w-24 bg-blue-600 mx-auto" />
+      <h2 className="text-5xl md:text-5xl text-black font-bold mt-6 mb-25">
+        Clients who place their trust in us
       </h2>
 
       <div className="overflow-hidden relative w-full">

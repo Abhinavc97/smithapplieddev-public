@@ -29,7 +29,7 @@ export default function Navbar() {
       onMouseEnter={() => setHovering(true)}
       onMouseLeave={() => setHovering(false)}
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
-        isVisible ? "bg-black  shadow-md" : "bg-transparent"
+        isVisible ? "bg-white  shadow-md" : "bg-white/15"
       }`}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-5">
@@ -49,7 +49,7 @@ export default function Navbar() {
         </div>
 
         {/* Full-width Nav */}
-        <ul className="hidden md:flex flex-1 justify-around text-lg  text-white tracking-wide">
+        <ul className="hidden md:flex flex-1 justify-around text-lg  text-black tracking-wide">
           {navItems.map(({ label, id }) => (
             <li key={id}>
               <a

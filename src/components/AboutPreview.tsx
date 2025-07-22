@@ -1,8 +1,9 @@
 export default function AboutPreview() {
   return (
-    <section id="about" className="py-24 px-6 bg-gradient-to-r from-black to-gray-800 text-white-900 text-center">
+    <section id="about" className="py-24 px-6 bg-white text-black text-left px-24">
+      <div className="w-16 h-2 bg-blue-600 mb-6"></div>
       <h2 className="text-4xl font-bold mb-6">About Smith Applied Solutions</h2>
-      <p className="max-w-3xl mx-auto text-lg text-white-600 mb-10">
+      <p className="max-w-3xl text-lg text-black mb-10">
         Smith Applied Solutions is an innovation-first manufacturer specializing in industrial safety systems including
         passively cooled emergency showers, weatherproof enclosures, and mobile safety units.
         We serve industries operating in extreme environments with reliability and compliance at the core.
