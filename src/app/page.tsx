@@ -1,6 +1,6 @@
 import HeroSection from "@/components/HeroSection";
 import ProductTiles from "@/components/ProductTiles";
-import CoolingTech from "@/components/CoolingTech";
+{/*import CoolingTech from "@/components/CoolingTech";*/}
 import AboutPreview from "@/components/AboutPreview";
 import ClientMarquee from "@/components/ClientMarquee";
 import ZeroBeliefOrbit from "@/components/banner";

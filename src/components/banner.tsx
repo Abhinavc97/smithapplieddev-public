@@ -218,8 +218,8 @@ const ZeroIdeologyVisual = () => {
               {/* Bottom Text */}
               <div className="text-left mt-16 max-w-4xl">
                 <p className="text-lg md:text-xl text-white/90 leading-relaxed font-light">
-                  Our innovative solutions don't just reduce costs, they eliminate them entirely. 
-                  This isn't just optimization; it's transformation to true operational excellence.
+                  Our innovative solutions {`don't`} just reduce costs, they eliminate them entirely. 
+                  This {`isn't`} just optimization; {`it's`} transformation to true operational excellence.
                 </p>
                 
                 {hasAnimated && (
