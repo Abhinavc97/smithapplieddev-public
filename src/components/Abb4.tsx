@@ -7,7 +7,8 @@ const OverlappingContentSection = () => {
       <div className="mb-60">
       {/* Single Background Image */}
       <img src="/images/abb/Did_you_know_KV_200819_tescik 2_16x9 copy.jpg"
-      className="absolute left-20 top-1/4 transform -translate-y-1/2 w-65/100 h-auto"/>
+      className="absolute left-20 top-1/4 transform -translate-y-1/2 w-65/100 h-auto"
+      alt=""/>
         
      
 
@@ -31,7 +32,7 @@ const OverlappingContentSection = () => {
             in 1958 contribute to the latest Mars expedition? And what does the 
             monitoring of industrial motors have in common with a conventional 
             fitness tracker? Here, we take you through some of the most interesting 
-            facts and trivia of our company's portfolio – with short, easy to 
+            facts and trivia of our {`company's`} portfolio – with short, easy to 
             understand explanations.
           </p>
           
@@ -48,7 +49,7 @@ const OverlappingContentSection = () => {
         <div>
         {/* Single Background Image */}
       <img src="/images/abb/gen-3-car-4_16x9 copy.jpg"
-      className="absolute right-20 top-3/4 transform -translate-y-1/2 w-3/4 h-auto"/>
+      className="absolute right-20 top-3/4 transform -translate-y-1/2 w-3/4 h-auto" alt=""/>
         
      
 

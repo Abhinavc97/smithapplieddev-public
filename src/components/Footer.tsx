@@ -1,6 +1,6 @@
 'use client';
 import Link from 'next/link';
-import Image from 'next/image';
+
 import { Facebook, Instagram, Linkedin, Twitter, Youtube } from 'lucide-react';
 
 export default function Footer() {

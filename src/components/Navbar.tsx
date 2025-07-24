@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useEffect, useState } from "react";
 
 export default function Navbar() {
-  const [hovering, setHovering] = useState(false);
+  
   const [scrolled, setScrolled] = useState(false);
   const [scrollDirection, setScrollDirection] = useState('up');
   const [lastScrollY, setLastScrollY] = useState(0);
@@ -44,8 +44,7 @@ export default function Navbar() {
 
   return (
     <nav
-      onMouseEnter={() => setHovering(true)}
-      onMouseLeave={() => setHovering(false)}
+      
       className="fixed top-0 left-0 w-full z-50"
       style={customFontStyle}
     >

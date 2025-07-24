@@ -12,7 +12,7 @@ const abb1 = () => {
             Q2 2025
           </h1>
           <p className="text-sm md:text-sm font-bold text-gray-700 mb-8 leading-relaxed ">
-            ABB's 2025 Q2 numbers at a glance
+            {`ABB's`} 2025 Q2 numbers at a glance
           </p>
           <button className="bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-full font-medium transition-colors">
             Learn more
