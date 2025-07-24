@@ -1,9 +1,14 @@
 import HeroSection from "@/components/HeroSection";
+import Abb1 from "@/components/Abb1";
+import Abb2 from "@/components/Abb2";
+import Abb3 from "@/components/Abb3";
+import Abb4 from "@/components/Abb4";
 import ProductTiles from "@/components/ProductTiles";
 {/*import CoolingTech from "@/components/CoolingTech";*/}
 import AboutPreview from "@/components/AboutPreview";
 import ClientMarquee from "@/components/ClientMarquee";
-import ZeroBeliefOrbit from "@/components/banner";
+{/*import ZeroBelief from "@/components/banner";*/}
+
 
 
 export default function Home() {
@@ -11,11 +16,15 @@ export default function Home() {
     <main>
       
       <HeroSection />
-      <ZeroBeliefOrbit />
-      <ProductTiles />
+      < Abb1 />
+      < Abb2 />
+      < Abb3 />
+      < Abb4 />
+      {/* <ZeroBelief />
+      <ProductTiles /> 
       <ClientMarquee />
-      {/* <CoolingTech /> */}
-      <AboutPreview />
+      <CoolingTech /> 
+      <AboutPreview />*/}
     </main>
   );
 }

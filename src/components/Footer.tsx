@@ -6,43 +6,45 @@ import { Facebook, Instagram, Linkedin, Twitter, Youtube } from 'lucide-react';
 export default function Footer() {
   const footerSections = [
     {
-      title: "Products & Services",
+      title: "Products & Systems",
       links: [
-        { name: "All Products", href: "/products" },
+        { name: "Offerings A-Z", href: "/products" },
         { name: "Services", href: "/services" },
-        { name: "Where to buy", href: "/locations" },
-        { name: "Support", href: "/support" }
+        { name: "Where to buy", href: "/locations" }
       ]
     },
     {
-      title: "Solutions",
+      title: "Industry Solutions",
       links: [
-        { name: "For Business", href: "/business" },
-        { name: "For Enterprise", href: "/enterprise" },
-        { name: "For Developers", href: "/developers" },
-        { name: "Partnerships", href: "/partners" },
-        { name: "Integrations", href: "/integrations" }
+        { name: "Channel partners", href: "/business" },
+        { name: "Buildings & infrastructure", href: "/enterprise" },
+        { name: "Industrial automation", href: "/developers" },
+        { name: "Marine & ports", href: "/partners" },
+        { name: "Oil & gas", href: "/integrations" },
+        { name: "Power generation", href: "/integrations" }
       ]
     },
     {
-      title: "Resources",
+      title: "Investors",
       links: [
-        { name: "Documentation", href: "/docs" },
-        { name: "Blog", href: "/blog" },
-        { name: "Case Studies", href: "/case-studies" },
-        { name: "White Papers", href: "/resources" },
-        { name: "Events", href: "/events" }
+        { name: "Investor & shareholder resources", href: "/docs" },
+        { name: "Quarterly results & annual reports", href: "/blog" },
+        { name: "Corporate governance", href: "/case-studies" },
+        { name: "Calendar, events and publications", href: "/resources" }
+        
       ]
     },
     {
       title: "Company",
       links: [
-        { name: "About Us", href: "/about" },
-        { name: "Careers", href: "/careers" },
-        { name: "News", href: "/news" },
-        { name: "Contact", href: "/contact" },
+        { name: "Customer events", href: "/about" },
+        { name: "News & media", href: "/careers" },
+        { name: "Who we are", href: "/news" },
+        { name: "Innovation", href: "/contact" },
+        { name: "Careers", href: "/events" },
         { name: "Sustainability", href: "/sustainability" },
-        { name: "Leadership", href: "/leadership" }
+        { name: "Our values", href: "/leadership" },
+        { name: "Supplying", href: "/leadership" }
       ]
     }
   ];
@@ -63,27 +65,16 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="bg-gray-600 text-white">
+    <footer className="bg-white text-white">
+     <div className="bg-white max-w-2xl w-full p-8 md:p-12">
+      <img src="/images/abb/abb-logo-payoff.svg"
+      className="absolute left-20 w-52 h-auto "/>
+      </div>
       {/* Main Footer Content */}
-      <div className="max-w-7xl mx-auto px-6 py-12">
-        
-        <div className="mb-8">
-          <div className="flex items-center space-x-2">
-            <Link href="/">
-              <Image
-                src="/images/logo.png"
-                alt="Smith Applied Solutions"
-                width={120}
-                height={50}
-                className="object-contain brightness-0 invert"
-              />
-            </Link>
-          </div>
-          
-        </div>
+      <div className="w-11/12 bg-gray-700 mx-auto py-12">
 
         {/* Footer Links Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8 max-w-5xl mx-auto">
           {footerSections.map((section) => (
             <div key={section.title}>
               <h3 className="text-lg font-semibold mb-4 tracking-wide">{section.title}</h3>
@@ -104,7 +95,7 @@ export default function Footer() {
         </div>
 
         {/* Social Media Links */}
-        <div className="flex justify-center lg:justify-end mb-8">
+        <div className="flex justify-center lg:justify-end mr-52">
           <div className="flex space-x-4">
             {socialLinks.map((social) => {
               const IconComponent = social.icon;
@@ -126,13 +117,13 @@ export default function Footer() {
       </div>
 
       {/* Bottom Bar */}
-      <div className="border-t border-gray-700">
-        <div className="max-w-7xl mx-auto px-6 py-4">
+      <div className= "bg-white">
+        <div className="w-11/12 mx-auto px-6 py-4 bg-gray-700 border-t-2 border-white">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             {/* Copyright */}
-            <div className="text-sm text-gray-400 tracking-wide">
+            {/*<div className="text-sm text-gray-400 tracking-wide">
               © {new Date().getFullYear()} Smith Applied Solutions. All rights reserved.
-            </div>
+            </div>*/}
             
             {/* Legal Links */}
             <div className="flex flex-wrap justify-center md:justify-end space-x-4 text-sm">

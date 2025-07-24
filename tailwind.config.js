@@ -6,10 +6,11 @@ module.exports = {
   ],
   theme: {
     extend: {
-      colors: {
-        smithBlue: "#0076c0",
-        smithOrange: "#f7931d",
-      },
+      
+      fontFamily: {
+        'sans': ['"Helvetica Neue"', 'Helvetica', 'Arial', 'sans-serif'],
+      }
+      
     },
   },
   plugins: [],
