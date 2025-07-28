@@ -6,7 +6,7 @@ const OverlappingContentSection = () => {
       
       <div className="mb-60">
       {/* Single Background Image */}
-      <img src="/images/abb/Did_you_know_KV_200819_tescik 2_16x9 copy.jpg"
+      <img src="/images/abb/home/Did_you_know_KV_200819_tescik 2_16x9 copy.jpg"
       className="absolute left-20 top-1/4 transform -translate-y-1/2 w-65/100 h-auto"
       alt=""/>
         
@@ -48,7 +48,7 @@ const OverlappingContentSection = () => {
 
         <div>
         {/* Single Background Image */}
-      <img src="/images/abb/gen-3-car-4_16x9 copy.jpg"
+      <img src="/images/abb/home/gen-3-car-4_16x9 copy.jpg"
       className="absolute right-20 top-3/4 transform -translate-y-1/2 w-3/4 h-auto" alt=""/>
         
      

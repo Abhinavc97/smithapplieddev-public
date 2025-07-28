@@ -1,8 +1,9 @@
 import HeroSection from "@/components/HeroSection";
-import Abb1 from "@/components/Abb1";
-import Abb2 from "@/components/Abb2";
-import Abb3 from "@/components/Abb3";
-import Abb4 from "@/components/Abb4";
+import Abb1 from "@/components/Home/Abb1";
+import Abb2 from "@/components/Home/Abb2";
+import Abb3 from "@/components/Home/Abb3";
+import Abb4 from "@/components/Home/Abb4";
+
 {/*import ProductTiles from "@/components/ProductTiles";
 import CoolingTech from "@/components/CoolingTech";
 import AboutPreview from "@/components/AboutPreview";

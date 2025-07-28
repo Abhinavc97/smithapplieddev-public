@@ -60,16 +60,16 @@ export default function Navbar() {
           
           {/* Top navigation links - Small Text: 14px, font-weight: 400 */}
           <div className="flex justify-end space-x-4 -mr-20 ">
-            <Link href="/news-media" className="text-sm font-medium text-gray-700 hover:text-blue-900 transition-colors">
+            <Link href="/news-media" className="text-sm font-medium text-gray-700 hover:text-red-900 transition-colors">
               News & Media
             </Link>
-            <Link href="/careers" className="text-sm font-medium text-gray-700 hover:text-blue-900 transition-colors">
+            <Link href="/careers" className="text-sm font-medium text-gray-700 hover:text-red-900 transition-colors">
               Careers
             </Link>
-            <Link href="/investors" className="text-sm font-medium text-gray-700 hover:text-blue-900 transition-colors">
+            <Link href="/investors" className="text-sm font-medium text-gray-700 hover:text-red-900 transition-colors">
               Investors
             </Link>
-            <Link href="/contact-us" className="text-sm font-medium text-gray-700 hover:text-blue-900 transition-colors">
+            <Link href="/contact-us" className="text-sm font-medium text-gray-700 hover:text-red-900 transition-colors">
               Contact Us
             </Link>
           </div>
@@ -99,10 +99,10 @@ export default function Navbar() {
               <li key={id}>
                 <a
                   href={`/${id}`}
-                  className="relative group px-4 py-2 hover:text-blue-900 transition-colors duration-200 text-center"
+                  className="relative group px-4 py-2 hover:text-red-700 transition-colors duration-200 text-center"
                 >
                   <span>{label}</span>
-                  <span className="absolute left-0 -bottom-1 w-0 h-0.5 bg-blue-900 transition-all group-hover:w-full"></span>
+                  <span className="absolute left-0 -bottom-1 w-0 h-0.5 bg-red-700 transition-all group-hover:w-full"></span>
                 </a>
               </li>
             ))}

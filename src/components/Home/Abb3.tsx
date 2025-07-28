@@ -5,7 +5,7 @@ const NewsCardsGrid = () => {
   const newsData = [
     {
       id: 1,
-      image: "images/abb/abb_emax3-circuit-breaker_16x9.avif",
+      image: "images/abb/home/abb_emax3-circuit-breaker_16x9.avif",
       category: "Electrification",
       title: "SACE Emax 3: Solving whats next",
       desc: "ABB has revealed the next generation of its flagship air circuit breaker. Aimed at large facilities with high power demands, including data centers, advanced manufacturing sites and critical infrastructure including hospitals and airports, Emax 3 is designed to address increased concerns about grid stability, cybersecurity, and the surging power needs of Artificial Intelligence (AI) in data centers.  ",
@@ -13,7 +13,7 @@ const NewsCardsGrid = () => {
     },
     {
       id: 2,
-      image: "/images/abb/ABB Motion key visual_whitepaper_2025_16x9.avif", 
+      image: "/images/abb/home/ABB Motion key visual_whitepaper_2025_16x9.avif", 
       category: "Motion",
       title: "Whitepaper: Achieving the COP28 UAE Consensus",
       desc:"ABB has set out the scale of the challenge facing the global industrial sector and emphasizes the critical role of industrial energy efficiency in meeting rising energy demand while strengthening energy security & affordability and driving industrial competitiveness. With 45% of the world’s electricity converted by industrial electric motors into motion, industrial energy efficiency is a part of the solution that cannot be overlooked.",
@@ -21,7 +21,7 @@ const NewsCardsGrid = () => {
     },
     {
       id: 3,
-      image: "/images/abb/Making a world of difference_16x9.avif",
+      image: "/images/abb/home/Making a world of difference_16x9.avif",
       category: "Process Automation", 
       title: "Making a world of difference",
       desc:"We automate, electrify, and digitalize the largest and most complex infrastructures on our planet – to make a world of difference through process automation.",
@@ -29,7 +29,7 @@ const NewsCardsGrid = () => {
     },
     {
       id: 4,
-      image: "/images/abb/Tile image Exhibition_16x9.avif",
+      image: "/images/abb/home/Tile image Exhibition_16x9.avif",
       category: "Robotics & Discrete Automation", 
       title: "Virtual Exhibition",
       desc:"ABB Robotics is a pioneer in robotics, machine automation and digital services, providing innovative solutions for a diverse range of industries, from automotive to electronics to logistics.",

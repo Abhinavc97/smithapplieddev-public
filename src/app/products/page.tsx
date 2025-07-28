@@ -1,13 +1,19 @@
-import ProductHero from '@/components/ProductHero';
-import ProductCatalogGrid from '@/components/ProductCatalog';
-
-export default function ProductsPage() {
+import AbbProductHero from "@/components/Products/AbbProductHero";
+import AbbProduct1 from "@/components/Products/AbbProduct1";
+import AbbProduct2 from "@/components/Products/AbbProduct2";
+import AbbProduct3 from "@/components/Products/AbbProduct-highlights"
+import AbbProduct4 from "@/components/Products/AbbProduct-relateddtopics"
+import ContactSection from "@/components/ContactSection";
+export default function ProductCatalog() {
   return (
-    <main className="relative bg-black text-white">
-      <ProductHero />
-      <section className="relative z-10 px-4 pb-24">
-        <ProductCatalogGrid />
-      </section>
+    <main>
+      <AbbProductHero/>
+      <AbbProduct1 />
+      <AbbProduct2 />
+      <AbbProduct3 />
+      <AbbProduct4 />
+      <ContactSection/>
+
     </main>
   );
 }
