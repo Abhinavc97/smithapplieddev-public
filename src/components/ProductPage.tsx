@@ -1,7 +1,7 @@
 'use client';
 import React, { useState } from 'react';
 
-const productpage = () => {
+const ProductPage = () => {
   const [isVideoPlaying, setIsVideoPlaying] = useState(false);
   const videoId = "YNrvyRLBS2Y"; // Replace with your YouTube video ID
   
@@ -102,4 +102,4 @@ const productpage = () => {
   );
 };
 
-export default productpage;
+export default ProductPage;

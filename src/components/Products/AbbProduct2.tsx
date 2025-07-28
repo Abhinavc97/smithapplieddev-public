@@ -132,7 +132,7 @@ const industries = [
 
 ];
 
-const abbproduct2 = () => {
+const AbbProduct2 = () => {
   const router = useRouter();
   function handleCardClick(link: string): void {
     router.push(link);
@@ -221,4 +221,4 @@ const abbproduct2 = () => {
   );
 };
 
-export default abbproduct2;
+export default AbbProduct2;

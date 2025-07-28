@@ -2,7 +2,7 @@
 import React from 'react';
 
 
-const abbproduct1 = () => {
+const AbbProduct1 = () => {
     return (
         <div className="w-full bg-white">
             <div className="max-w-7xl mx-auto px-8 md:px-16 lg:px-24 py-5 md:py-5 lg:py-5">
@@ -20,7 +20,7 @@ const abbproduct1 = () => {
                     <div className="text-base font-light text-gray-800 mb-10">
 
                         <p className="mb-6 text-black">
-                            Welcome to ABB's Motors and Generators, your ultimate destination for high-efficiency motors and dependable power generators. With an unwavering commitment to sustainability and efficiency, we offer a comprehensive range of solutions designed to energize the transformation of industries, enabling a more productive, sustainable future.
+                            Welcome to {`ABB's`} Motors and Generators, your ultimate destination for high-efficiency motors and dependable power generators. With an unwavering commitment to sustainability and efficiency, we offer a comprehensive range of solutions designed to energize the transformation of industries, enabling a more productive, sustainable future.
                         </p>
 
                         <ul className="list-none space-y-1">
@@ -52,4 +52,4 @@ const abbproduct1 = () => {
     );
 };
 
-export default abbproduct1;
+export default AbbProduct1;
