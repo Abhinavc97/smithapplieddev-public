@@ -1,4 +1,4 @@
-import HeroSection from "@/components/HeroSection";
+import HeroSection from "@/components/Home/HeroSection";
 import Abb1 from "@/components/Home/Abb1";
 import Abb2 from "@/components/Home/Abb2";
 import Abb3 from "@/components/Home/Abb3";

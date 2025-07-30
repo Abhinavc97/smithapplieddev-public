@@ -1,13 +1,56 @@
 'use client';
+import { useRouter } from 'next/navigation';
+import Image from 'next/image';
 import React, { useState } from 'react';
+
+
+const cards = [
+  {
+    id: 1,
+    image: "/images/abb/products/abb_picto_48x48_08_headset_0344.png",
+    title: "Contact Us now",
+    desc: "Complete our simple form and a member of the ABB team will get in touch",
+    button: "Get in touch",
+    link: "/"
+  },
+  {
+    id: 2,
+    image: "/images/abb/products/abb_picto_48x48_10_people_0446.png",
+    title: "Channel partner",
+    desc: "Looking where to buy? quickly find a ABB channel partner",
+    button: "Find a channel partner",
+    link: "/"
+  },
+  {
+    id: 3,
+    image: "/images/abb/products/abb_picto_48x48_03_low_voltage_motor_0086.png",
+    title: "ABB Optimizer",
+    desc: "An online tool that helps you to find the optimal electrical motor for any MEPS worldwide",
+    button: "View the ABB Optimizer",
+    link: "/"
+  },
+  {
+    id: 4,
+    image: "/images/abb/products/abb_picto_48x48_09_paper_stack_0421.png",
+    title: "LV Titanium Variable Speed Motor",
+    desc: "Click below to view the Product Note",
+    button: "View product note",
+    link: "/"
+  }
+];
 
 const ProductPage = () => {
   const [isVideoPlaying, setIsVideoPlaying] = useState(false);
   const videoId = "YNrvyRLBS2Y"; // Replace with your YouTube video ID
-  
+
   const handlePlayClick = () => {
     setIsVideoPlaying(true);
   };
+
+  const router = useRouter();
+  function handleCardClick(link: string): void {
+    router.push(link);
+  }
 
   return (
     <div className="w-full bg-white -mt-4">
@@ -17,7 +60,7 @@ const ProductPage = () => {
           <div className="relative w-full" style={{ paddingBottom: '56.25%' /* 16:9 aspect ratio */ }}>
             {!isVideoPlaying ? (
               // Thumbnail with play button overlay
-              <div 
+              <div
                 className="absolute top-0 left-0 w-full h-full rounded-lg cursor-pointer group overflow-hidden"
                 onClick={handlePlayClick}
                 style={{
@@ -28,15 +71,13 @@ const ProductPage = () => {
               >
                 {/* Dark overlay on hover */}
                 <div className="absolute inset-0 bg-black opacity-0 group-hover:opacity-30 transition-opacity duration-300"></div>
-                
+
                 {/* Play button */}
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="w-14 h-14 bg-red-500 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-80 group-hover:scale-110 transition-all duration-300 shadow-2xl">
                     <div className="w-0 h-0 border-l-[16px] border-l-white border-t-[12px] border-t-transparent border-b-[12px] border-b-transparent ml-1"></div>
                   </div>
                 </div>
-                
-                
               </div>
             ) : (
               // YouTube iframe
@@ -59,30 +100,28 @@ const ProductPage = () => {
         <div className="max-w-5xl mb-4">
           <div className="w-16 h-2 bg-red-500 mt-16 mb-6"></div>
           <h2 className="text-4xl md:text-6xl font-bold text-gray-800 mb-14">
-           LV Titanium Variable Speed Motors
+            LV Titanium Variable Speed Motors
           </h2>
           <h3 className="text-4xl font-semibold text-gray-800 mb-14">
             Plug-and-play installation with built-in speed control
           </h3>
           <div className="text-base font-light text-gray-800 mb-10">
             <p className="mb-6 text-black">
-              {`ABB’s`} groundbreaking LV Titanium Variable Speed Motors combine an advanced drive module and 
-              highly efficient motor in a straightforward plug-and-play platform. Ideal for fans, pumps, compressors 
+              {`ABB's`} groundbreaking LV Titanium Variable Speed Motors combine an advanced drive module and
+              highly efficient motor in a straightforward plug-and-play platform. Ideal for fans, pumps, compressors
               and many other applications, they cut energy consumption, reduce emissions and save money.
-             </p> 
+            </p>
 
             <p className="mb-6 text-black">
-              Industrial customers asked for motors that will save energy and cut emissions, and are very simple to install. 
+              Industrial customers asked for motors that will save energy and cut emissions, and are very simple to install.
               ABB worked closely with OEMs and end users to develop the LV Titanium, a Variable Speed Motor that will set new standards
-              for performance in food and beverage, water treatment, chemical processing, and many other sectors. Compact size and 
-              plug-and-play functionality make the LV Titanium very easy to install, with no commissioning needed. IE5 ultra-premium 
+              for performance in food and beverage, water treatment, chemical processing, and many other sectors. Compact size and
+              plug-and-play functionality make the LV Titanium very easy to install, with no commissioning needed. IE5 ultra-premium
               efficiency reduces energy consumption, while robust, cast-iron frames ensure high reliability, uninterrupted operation
-              and minimized downtime. The LV Titanium offers a range of connections, and is easy to integrate with PLCs and other 
+              and minimized downtime. The LV Titanium offers a range of connections, and is easy to integrate with PLCs and other
               control devices. For customers sourcing higher volumes, ABB offers customization services to tailor the motors for a
               perfect match with the application.
-
             </p>
-            
           </div>
           <button className="bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-full text-base font-normal transition-colors">
             Discover how LV Titanium could benefit your operations
@@ -90,10 +129,142 @@ const ProductPage = () => {
 
           <div className="w-16 h-2 bg-red-500 mt-16 mb-6"></div>
           <h2 className="text-4xl font-semibold text-gray-800 mb-14">
-           How can we help?
+            How can we help?
           </h2>
 
+          {/* Cards Grid - UPDATED WITH FIXES */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {cards.map((item) => (
+              <div
+                key={item.id}
+                className="bg-white overflow-hidden transform duration-300 group flex flex-col h-full"
+              >
+                {/* Card Image */}
+                <div className="relative overflow-hidden mb-8">
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    className="w-max-48 max-h-48 items-start transition-transform duration-300 group"
+                  />
+                </div>
 
+                {/* Card Content - FLEXBOX LAYOUT FOR EQUAL HEIGHTS */}
+                <div className="flex flex-col flex-grow">
+                  {/* Title */}
+                  <h3 className="text-xl font-bold text-gray-900 transition-colors duration-300 leading-tight mb-4">
+                    {item.title}
+                  </h3>
+
+                  {/* Description - GROWS TO FILL SPACE */}
+                  <h4 className="text-md font-light text-gray-900 transition-colors duration-300 mb-6 flex-grow">
+                    {item.desc}
+                  </h4>
+
+                  {/* Button Container - PUSHED TO BOTTOM */}
+                  <div className="mt-auto">
+                    <button
+                      onClick={() => handleCardClick(item.link)}
+                      className="bg-red-500 hover:bg-red-600 text-white px-6 py-3 cursor-pointer rounded-full text-base font-normal transition-colors"
+                    >
+                      {item.button}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <Image src="/images/abb/products/vsd-cornerstonepage-separator-001-1.png"
+            alt="line graphic left to right"
+            width={600}
+            height={400}
+            className="mac-w-5xl h-auto mx-auto"
+          />
+
+          <div className="grid grid-cols-2  gap-8 items-start mb-14">
+            <div className="relative -ml-5">
+              <Image
+                src="/images/abb/products/abb_lv-titanium_v2_comp.jpg"
+                className="w-full h-auto object-cover top-1/3 transform translate-y-1/2"
+                width={400}
+                height={300}
+                alt="lv titanium"
+              />
+            </div>
+
+            <div className="bg-white text-black -mr-10">
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-14">
+                Key Customer Benefits
+              </h2>
+
+              <ul className="list-none font-light gap-y-2 leading-relaxed ">
+                <li>
+                  <strong>• Straightforward installation:</strong> Plug-and-play functionality makes the LV Titanium very easy to install, with commissioning already done at the factory.
+                </li>
+                <li>
+                  <strong>• IE5 efficiency:</strong> High efficiency reduces energy use and cuts power bills, while lower emissions help end users meet their sustainability commitments.
+                </li>
+                <li>
+                  <strong>• Easy process:</strong> The LV Titanium makes upgrading from fixed to variable speed operation simple - {`there’s`} no need to source drives separately, and connection work is reduced.
+                </li>
+                <li>
+                  <strong>• High power density:</strong> At least two frame sizes smaller than equivalent induction motors, the LV Titanium covers a wide speed range with full torque down to low speeds.
+                </li>
+                <li>
+                  <strong>• Fast integration:</strong> Modbus RTU, and a number of digital and analog I/Os make the LV Titanium easy to integrate with other plant equipment.
+                </li>
+                <li>
+                  <strong>• Streamlined design: </strong> The LV {`Titanium’s`} drive module has been purpose-designed to match the motor, producing a sleek unit that complements any equipment or plant environment.
+                </li>
+              </ul>
+            </div>
+
+          </div>
+
+          <Image src="/images/abb/products/vsd-cornerstonepage-separator-002-1.png"
+            alt="line graphic right to left"
+            width={600}
+            height={400}
+            className="max-w-5xl h-auto mx-auto"
+          />
+
+          <div className="w-16 h-2 bg-red-500 mt-16 mb-6"></div>
+          <h2 className="text-5xl font-semibold text-gray-800 mb-14">
+           Performance range
+          </h2>
+
+            <div className="max-w-4xl">
+              <h3 className="text-sm font-semibold text-gray-700 mb-2">
+                ABB General performance motor specification
+              </h3>
+              
+              <div className="bg-white text-sm mb-28">
+                <table className="w-full">
+                  <tbody>
+                    <tr className="border-b border-gray-200">
+                      <td className="py-2 pr-8 text-gray-600 font-normal">Frame sizes</td>
+                      <td className="py-2 text-gray-600 font-normal">71 - 160</td>
+                    </tr>
+                    <tr className="border-b border-gray-200">
+                      <td className="py-2 pr-8 text-gray-600 font-normal">Motor type</td>
+                      <td className="py-2 text-gray-600 font-normal">Permanent magnet</td>
+                    </tr>
+                    <tr className="border-b border-gray-200">
+                      <td className="py-2 pr-8 text-gray-600 font-normal">Output power</td>
+                      <td className="py-2 text-gray-600 font-normal">1.5 to 30 kW</td>
+                    </tr>
+                    <tr className="border-b border-gray-200">
+                      <td className="py-2 pr-8 text-gray-600 font-normal">Voltage</td>
+                      <td className="py-2 text-gray-600 font-normal">380-480V (+10/15%)</td>
+                    </tr>
+                    <tr className="border-b border-gray-200">
+                      <td className="py-2 pr-8 text-gray-600 font-normal">Efficiency class</td>
+                      <td className="py-2 text-gray-600 font-normal">IE5</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
 
 
         </div>

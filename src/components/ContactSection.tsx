@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link'
 
 const ContactSection = () => {
   return (
@@ -28,9 +29,11 @@ const ContactSection = () => {
                 <p className="text-lg font-light text-gray-600 mb-4 leading-relaxed">
                   Submit your inquiry and we will contact you
                 </p>
+                <Link href="/contact">
                 <button className="bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-full font-medium transition-all duration-300 shadow-md hover:shadow-lg">
                   Contact us
                 </button>
+                </Link>
               </div>
 
               {/* Find Channel Partner Column */}

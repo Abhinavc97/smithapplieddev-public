@@ -69,7 +69,7 @@ export default function Navbar() {
             <Link href="/investors" className="text-sm font-medium text-gray-700 hover:text-red-900 transition-colors">
               Investors
             </Link>
-            <Link href="/contact-us" className="text-sm font-medium text-gray-700 hover:text-red-900 transition-colors">
+            <Link href="/contact" className="text-sm font-medium text-gray-700 hover:text-red-900 transition-colors">
               Contact Us
             </Link>
           </div>

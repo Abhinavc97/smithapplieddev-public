@@ -1,6 +1,6 @@
 export default function AboutPreview() {
   return (
-    <section id="about" className="py-24 px-6 bg-white text-black text-left px-24">
+    <section id="about" className="py-24  bg-white text-black text-left px-24">
       <div className="w-16 h-2 bg-blue-600 mb-6"></div>
       <h2 className="text-4xl font-bold mb-6">About Smith Applied Solutions</h2>
       <p className="max-w-3xl text-lg text-black mb-10">
