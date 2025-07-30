@@ -590,7 +590,7 @@ const ContactForm = () => {
                   <span className="text-xl font-medium text-gray-800  mb-5">
                     What is {mathQuestion} ?
                   </span>
-                  <div className="text-xs text-gray-500"> Can't Solve?
+                  <div className="text-xs text-gray-500"> {`Can't`} Solve?
                   <button
                     type="button"
                     onClick={generateMathQuestion}

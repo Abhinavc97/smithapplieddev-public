@@ -113,15 +113,21 @@ const Downloads = () => {
               <span className="text-gray-700">Available documents:</span>
               {searchTerm && (
                 <span className="text-sm text-gray-500">
-                  Showing {filteredDocuments.length} results for "{searchTerm}"
+                  Showing {filteredDocuments.length} results for {`"${searchTerm}"`}
                 </span>
               )}
             </div>
             <button 
+              onClick={() => setShowAdvancedSearch(!showAdvancedSearch)}
               className="text-gray-600 hover:text-gray-800 text-sm font-light leading-loose flex items-center space-x-1"
             >
               <span>Advanced search</span>
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg 
+                className={`w-4 h-4 transition-transform ${showAdvancedSearch ? 'rotate-90' : ''}`} 
+                fill="none" 
+                stroke="currentColor" 
+                viewBox="0 0 24 24"
+              >
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
               </svg>
             </button>
@@ -129,21 +135,21 @@ const Downloads = () => {
 
           {/* Advanced Search Panel */}
           {showAdvancedSearch && (
-            <div className="bg-blue-50 border-b border-gray-200 px-6 py-4">
+            <div className="bg-gray-50 border-b border-gray-200 px-6 py-4">
               <div className="flex space-x-4">
                 <input
                   type="text"
                   placeholder="Search documents..."
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
-                  className="flex-1 px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  className="flex-1 px-4 py-2 border border-gray-300 focus:ring-2 focus:ring-gray-500 focus:border-transparent"
                 />
-                <button className="px-6 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700">
+                <button className="px-6 py-2 bg-gray-600 text-white hover:bg-gray-700">
                   Search
                 </button>
                 <button 
                   onClick={() => setSearchTerm('')}
-                  className="px-6 py-2 bg-gray-300 text-gray-700 rounded-md hover:bg-gray-400"
+                  className="px-6 py-2 bg-gray-300 text-gray-700 hover:bg-gray-400"
                 >
                   Clear
                 </button>
