@@ -70,7 +70,7 @@ const NewsCardsGrid = () => {
 
         {/* Section Header */}
         <div className="mb-12">
-          <div className="w-12 h-2 bg-red-500 mb-6"></div>
+          <div className="w-12 h-2 bg-brand-blue-400 mb-6"></div>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
             Latest news and stories
           </h2>

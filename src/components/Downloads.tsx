@@ -96,7 +96,7 @@ const Downloads = () => {
       <div className="max-w-7xl mx-auto px-8 md:px-16 lg:px-24">
         {/* Section Header */}
         <div className="mb-3">
-          <div className="w-16 h-2 bg-red-500 mb-6"></div>
+          <div className="w-16 h-2 bg-brand-blue-400 mb-6"></div>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-8">
             Downloads
           </h2>

@@ -151,7 +151,7 @@ const ZeroIdeologyVisual = () => {
                   We Believe in <span className="font-black">ZERO</span>
                 </h1>
                 <p className="text-xl md:text-2xl text-white/90 font-light">
-                  Operational Excellence
+                  We believe in operational excellence
                 </p>
               </div>
 
@@ -222,14 +222,14 @@ const ZeroIdeologyVisual = () => {
                   This {`isn't`} just optimization; {`it's`} transformation to true operational excellence.
                 </p>
                 
-                {hasAnimated && (
+                {/*{hasAnimated && (
                   <button
                     onClick={reset}
                     className="mt-8 px-6 py-3 rounded-full border border-white/30 text-white/80 hover:bg-white/10 hover:text-white transition-all duration-300 backdrop-blur-sm text-sm"
                   >
                     ↻ Replay Animation
                   </button>
-                )}
+                )}*/}
               </div>
 
               {/* Disclaimer */}

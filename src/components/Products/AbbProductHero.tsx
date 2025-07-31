@@ -5,17 +5,17 @@ const HeroSlideshowBanner = () => {
   const slides = [
     {
       id: 1,
-      image: "/images/abb/products/lv-exploding.jpg",
-      category: "LV Titanium Variable Speed Motors",
-      title: "Smarter speed control, better efficiency, seamless performance",
-      buttonText: "Discover LV Titanium",
-      buttonLink: "/products/lv-titanium"
+      image: "/images/sa/Web Home_Navigation.png",
+      category: "Passive Cooled Safety Tank Shower",
+      title: "Zero maintenance, full compliance, unmatched reliability",
+      buttonText: "Discover PC Safety",
+      buttonLink: "/products/productpage"
     },
     {
       id: 2,
-      image: "/images/abb/products/abb_tie-campaign_website_banner_1280x720_dw_0218_v19ea201f5c1f463c09537ff0000433538.jpg", 
-      category: "Top Industrial Efficiency",
-      title: "Achieving energy efficiency for large motor-driven systems ",
+      image: "/images/sa/hybrid_cooled_techology.jpg", 
+      category: "Hybrid Cooled Safety Tank Shower",
+      title: "Enhancing safety infrastructure with energy-smart hybrid cooling ",
       buttonText: "Read more",
       buttonLink: "/products/robotics"
     },
@@ -94,7 +94,7 @@ const HeroSlideshowBanner = () => {
         <div className="w-full max-w-7xl mx-auto px-8 md:px-16 lg:px-24">
           <div className="max-w-6xl">
             {/* Red Accent Line */}
-            <div className="w-20 h-3 bg-red-500 mb-8"></div>
+            <div className="w-20 h-3 bg-brand-blue-400 mb-8"></div>
             
             {/* Category */}
             <p className="text-white text-3xl md:text-3xl mb-3 font-regular">

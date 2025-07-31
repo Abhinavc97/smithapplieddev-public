@@ -1,4 +1,5 @@
 'use client';
+import Link from 'next/link';
 import React from 'react';
 
 
@@ -9,42 +10,44 @@ const AbbProduct1 = () => {
 
                 {/* Section Header */}
                 <div className="max-w-5xl mb-4">
-                    <div className="w-16 h-2 bg-red-500 mt-16 mb-6"></div>
+                    <div className="w-16 h-2 bg-brand-blue-400 mt-16 mb-6"></div>
                     <h2 className="text-4xl md:text-6xl font-bold text-gray-800 mb-14">
-                        Motors and Generators
+                        Emergency Tank Showers
                     </h2>
                     <h3 className="text-4xl font-semibold text-gray-800 mb-14">
-                        Transforming industry with energy-efficient motors and reliable power generators
+                        Transforming safety with precision-engineered tanks and passive cooling innovation
                     </h3>
 
                     <div className="text-base font-light text-gray-800 mb-10">
 
                         <p className="mb-6 text-black">
-                            Welcome to {`ABB's`} Motors and Generators, your ultimate destination for high-efficiency motors and dependable power generators. With an unwavering commitment to sustainability and efficiency, we offer a comprehensive range of solutions designed to energize the transformation of industries, enabling a more productive, sustainable future.
+                            Welcome to Smith Applied Solutions, your trusted source for next-generation emergency tank showers engineered for performance and resilience. Our passive and hybrid-cooled systems are built to operate flawlessly in extreme conditions—without relying on external power—making safety more reliable, sustainable, and future-ready.
                         </p>
 
                         <ul className="list-none space-y-1">
                             <li>
-                                <strong>• Comprehensive Range:</strong> Our wide range of electric motors and industrial generators meets the diverse needs of businesses across industries.
+                                <strong>• Full Climate Resilience:</strong> Designed for high-heat and off-grid environments, our systems ensure thermal readiness no matter the weather.
                             </li>
                             <li>
-                                <strong>• Energy Efficiency:</strong> Our energy-efficient motors are designed to lower operational costs and reduce environmental impact.
+                                <strong>• Passive & Hybrid Cooling:</strong> Choose from zero-power passive systems or hybrid solutions that combine chiller and passive cooling for maximum control.
                             </li>
                             <li>
-                                <strong>• High Performance:</strong> Experience the reliability and performance of our ABB motors and ABB generators.
+                                <strong>• Maintenance-Free Operation:</strong> Engineered with simplicity and durability in mind, our systems require little to no ongoing upkeep.
                             </li>
                             <li>
-                                <strong>• Tailored Solutions:</strong> We offer motors and generators that cater to specific industrial needs, from synchronous to asynchronous motors, and more.
+                                <strong>• Compliance Without Compromise:</strong> Fully ANSI and OSHA compliant, delivering safe water temperatures even in the harshest environments.
                             </li>
                             <li>
-                                <strong>• Unmatched After-sales Service:</strong> Benefit from our excellent motor service and maintenance that ensures the longevity of your investment.
+                                <strong>• Scalable Safety Solutions:</strong> Whether it's a remote facility or a large industrial site, our modular systems adapt to your safety needs with ease.
                             </li>
                         </ul>
                     </div>
 
-                    <button className="bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-full text-base font-normal transition-colors">
-                    Contact our sales team to find the perfect solution for your needs
+                    <Link href="/contact">
+                    <button className="bg-brand-blue-400 hover:bg-brand-blue-500 text-white px-8 py-3 rounded-full text-base font-normal transition-colors">
+                        Contact our sales team to find the perfect solution for your needs
                     </button>
+                    </Link>
 
                 </div>
             </div>

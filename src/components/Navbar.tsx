@@ -60,16 +60,16 @@ export default function Navbar() {
           
           {/* Top navigation links - Small Text: 14px, font-weight: 400 */}
           <div className="flex justify-end space-x-4 -mr-20 ">
-            <Link href="/news-media" className="text-sm font-medium text-gray-700 hover:text-red-900 transition-colors">
+            <Link href="/news-media" className="text-sm font-medium text-gray-700 hover:text-brand-blue-900 transition-colors">
               News & Media
             </Link>
-            <Link href="/careers" className="text-sm font-medium text-gray-700 hover:text-red-900 transition-colors">
+            <Link href="/careers" className="text-sm font-medium text-gray-700 hover:text-brand-blue-900 transition-colors">
               Careers
             </Link>
-            <Link href="/investors" className="text-sm font-medium text-gray-700 hover:text-red-900 transition-colors">
+            <Link href="/investors" className="text-sm font-medium text-gray-700 hover:text-brand-blue-900 transition-colors">
               Investors
             </Link>
-            <Link href="/contact" className="text-sm font-medium text-gray-700 hover:text-red-900 transition-colors">
+            <Link href="/contact" className="text-sm font-medium text-gray-700 hover:text-brand-blue-900 transition-colors">
               Contact Us
             </Link>
           </div>
@@ -84,11 +84,11 @@ export default function Navbar() {
           <div className="flex-shrink-0 absolute left-0 pl-6">
             <Link href="/">
               <Image
-                src="/images/abb/abb-logo.svg"
+                src="/images/sa/logo.png"  //"/images/abb/abb-logo.svg"
                 alt="Smith Applied Solutions"
                 width={80}
                 height={25}
-                className="object-contain"
+                className="object-contain w-28 h-auto"
               />
             </Link>
           </div>
@@ -99,10 +99,10 @@ export default function Navbar() {
               <li key={id}>
                 <a
                   href={`/${id}`}
-                  className="relative group px-4 py-2 hover:text-red-700 transition-colors duration-200 text-center"
+                  className="relative group px-4 py-2 hover:text-brand-blue transition-colors duration-200 text-center"
                 >
                   <span>{label}</span>
-                  <span className="absolute left-0 -bottom-1 w-0 h-0.5 bg-red-700 transition-all group-hover:w-full"></span>
+                  <span className="absolute left-0 -bottom-1 w-0 h-0.5 bg-brand-blue transition-all group-hover:w-full"></span>
                 </a>
               </li>
             ))}
@@ -113,7 +113,7 @@ export default function Navbar() {
             {/* Search Icon */}
             <Link href="/search" className="p-2 hover:bg-gray-100 rounded-full transition-colors group">
               <svg 
-                className="w-7 h-7 text-gray-600 group-hover:text-blue-900 transition-colors" 
+                className="w-7 h-7 text-gray-600 group-hover:text-brand-blue-900 transition-colors" 
                 fill="none" 
                 stroke="currentColor" 
                 viewBox="0 0 24 24"
@@ -130,7 +130,7 @@ export default function Navbar() {
             {/* Globe/Network Icon */}
             <Link href="/global" className="p-2 hover:bg-gray-100 rounded-full transition-colors group">
               <svg 
-                className="w-7 h-7 text-gray-600 group-hover:text-blue-900 transition-colors" 
+                className="w-7 h-7 text-gray-600 group-hover:text-brand-blue-900 transition-colors" 
                 fill="none" 
                 stroke="currentColor" 
                 viewBox="0 0 24 24"
@@ -147,7 +147,7 @@ export default function Navbar() {
             {/* User/Profile Icon */}
             <Link href="/profile" className="p-2 hover:bg-gray-100 rounded-full transition-colors group">
               <svg 
-                className="w-7 h-7 text-gray-600 group-hover:text-blue-900 transition-colors" 
+                className="w-7 h-7 text-gray-600 group-hover:text-brand-blue-900 transition-colors" 
                 fill="none" 
                 stroke="currentColor" 
                 viewBox="0 0 24 24"

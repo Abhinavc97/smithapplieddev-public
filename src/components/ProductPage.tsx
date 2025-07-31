@@ -11,7 +11,7 @@ const cards = [
     title: "Contact Us now",
     desc: "Complete our simple form and a member of the ABB team will get in touch",
     button: "Get in touch",
-    link: "/"
+    link: "/contact"
   },
   {
     id: 2,
@@ -64,7 +64,7 @@ const ProductPage = () => {
                 className="absolute top-0 left-0 w-full h-full rounded-lg cursor-pointer group overflow-hidden"
                 onClick={handlePlayClick}
                 style={{
-                  backgroundImage: `url(/images/abb/products/abb_lv-titanium_v2_comp.jpg)`,
+                  backgroundImage: `url(/images/sa/hybrid_cooled_techology.jpg)`,
                   backgroundSize: 'cover',
                   backgroundPosition: 'center'
                 }}
@@ -74,7 +74,7 @@ const ProductPage = () => {
 
                 {/* Play button */}
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-14 h-14 bg-red-500 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-80 group-hover:scale-110 transition-all duration-300 shadow-2xl">
+                  <div className="w-14 h-14 bg-brand-blue-400 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-80 group-hover:scale-110 transition-all duration-300 shadow-2xl">
                     <div className="w-0 h-0 border-l-[16px] border-l-white border-t-[12px] border-t-transparent border-b-[12px] border-b-transparent ml-1"></div>
                   </div>
                 </div>
@@ -98,36 +98,34 @@ const ProductPage = () => {
       <div className="max-w-7xl mx-auto px-8 md:px-16 lg:px-24 py-5 md:py-5 lg:py-5">
         {/* Section Header */}
         <div className="max-w-5xl mb-4">
-          <div className="w-16 h-2 bg-red-500 mt-16 mb-6"></div>
+          <div className="w-16 h-2 bg-brand-blue-400 mt-16 mb-6"></div>
           <h2 className="text-4xl md:text-6xl font-bold text-gray-800 mb-14">
-            LV Titanium Variable Speed Motors
+            Passive Cooled Emergency Shower
           </h2>
           <h3 className="text-4xl font-semibold text-gray-800 mb-14">
-            Plug-and-play installation with built-in speed control
+            Instant setup, adaptive cooling, engineered for extreme conditions
           </h3>
           <div className="text-base font-light text-gray-800 mb-10">
             <p className="mb-6 text-black">
-              {`ABB's`} groundbreaking LV Titanium Variable Speed Motors combine an advanced drive module and
-              highly efficient motor in a straightforward plug-and-play platform. Ideal for fans, pumps, compressors
-              and many other applications, they cut energy consumption, reduce emissions and save money.
+              {`Smith's`} breakthrough FastCool™ Safety Tank Showers combine patented passive cooling technology with rugged, high-durability construction in a simple plug-and-play system. Ideal for remote sites, hazardous zones, and extreme climates, they eliminate energy consumption, require no maintenance, and deliver compliant performance—anytime, anywhere.
             </p>
 
             <p className="mb-6 text-black">
-              Industrial customers asked for motors that will save energy and cut emissions, and are very simple to install.
-              ABB worked closely with OEMs and end users to develop the LV Titanium, a Variable Speed Motor that will set new standards
-              for performance in food and beverage, water treatment, chemical processing, and many other sectors. Compact size and
-              plug-and-play functionality make the LV Titanium very easy to install, with no commissioning needed. IE5 ultra-premium
-              efficiency reduces energy consumption, while robust, cast-iron frames ensure high reliability, uninterrupted operation
-              and minimized downtime. The LV Titanium offers a range of connections, and is easy to integrate with PLCs and other
-              control devices. For customers sourcing higher volumes, ABB offers customization services to tailor the motors for a
-              perfect match with the application.
+              Industrial customers needed emergency safety systems that perform reliably in extreme heat, require no power, and are effortless to install.
+              Smith worked closely with safety officers and plant engineers to develop the FastCool™ Safety Tank Shower—a passively cooled solution that
+              sets a new standard for performance in oil & gas, mining, chemical manufacturing, and other high-risk sectors. Its compact footprint and
+              plug-and-play design make it easy to install with no wiring, no commissioning, and zero maintenance.
+
+              Our patented cooling technology maintains ANSI Z358.1 compliant water temperatures, even during peak summer without using electricity.
+              Built from corrosion-resistant GRP and optional stainless steel, FastCool™ ensures uninterrupted safety readiness and maximum operational uptime.
+              For customers with unique site needs, Smith offers custom fabrication to ensure a perfect fit for any environment.
             </p>
           </div>
-          <button className="bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-full text-base font-normal transition-colors">
-            Discover how LV Titanium could benefit your operations
+          <button className="bg-brand-blue-400 hover:bg-brand-blue-500 text-white px-8 py-3 rounded-full text-base font-normal transition-colors">
+            Learn how FastCool™ helps you stay compliant, resilient, and ready
           </button>
 
-          <div className="w-16 h-2 bg-red-500 mt-16 mb-6"></div>
+          <div className="w-16 h-2 bg-brand-blue-400 mt-16 mb-6"></div>
           <h2 className="text-4xl font-semibold text-gray-800 mb-14">
             How can we help?
           </h2>
@@ -164,7 +162,7 @@ const ProductPage = () => {
                   <div className="mt-auto">
                     <button
                       onClick={() => handleCardClick(item.link)}
-                      className="bg-red-500 hover:bg-red-600 text-white px-6 py-3 cursor-pointer rounded-full text-base font-normal transition-colors"
+                      className="bg-brand-blue-400 hover:bg-brand-blue-500 text-white px-6 py-3 cursor-pointer rounded-full text-base font-normal transition-colors"
                     >
                       {item.button}
                     </button>
@@ -174,11 +172,11 @@ const ProductPage = () => {
             ))}
           </div>
 
-          <Image src="/images/abb/products/vsd-cornerstonepage-separator-001-1.png"
+          <Image src="/images/sa/image.png"
             alt="line graphic left to right"
             width={600}
             height={400}
-            className="mac-w-5xl h-auto mx-auto"
+            className="max-w-5xl h-auto mx-auto"
           />
 
           <div className="grid grid-cols-2  gap-8 items-start mb-14">
@@ -199,72 +197,84 @@ const ProductPage = () => {
 
               <ul className="list-none font-light gap-y-2 leading-relaxed ">
                 <li>
-                  <strong>• Straightforward installation:</strong> Plug-and-play functionality makes the LV Titanium very easy to install, with commissioning already done at the factory.
+                  <strong>• Straightforward installation:</strong> Plug-and-play design allows for fast setup with no electrical connection, making it ideal for both new and retrofit installations.
                 </li>
                 <li>
-                  <strong>• IE5 efficiency:</strong> High efficiency reduces energy use and cuts power bills, while lower emissions help end users meet their sustainability commitments.
+                  <strong>• Zero energy consumption:</strong> Patented FastCool™ technology cools water without electricity or moving parts, cutting operating costs and environmental impact.
                 </li>
                 <li>
-                  <strong>• Easy process:</strong> The LV Titanium makes upgrading from fixed to variable speed operation simple - {`there’s`} no need to source drives separately, and connection work is reduced.
+                  <strong>• Maintenance-free operation:</strong> No pumps, no compressors, no worries — the system is built for long-term reliability with zero maintenance requirements.
                 </li>
                 <li>
-                  <strong>• High power density:</strong> At least two frame sizes smaller than equivalent induction motors, the LV Titanium covers a wide speed range with full torque down to low speeds.
+                  <strong>• Compact and robust:</strong> GRP tank and corrosion-resistant cooling units are engineered for extreme environments with high durability and structural strength.
                 </li>
                 <li>
-                  <strong>• Fast integration:</strong> Modbus RTU, and a number of digital and analog I/Os make the LV Titanium easy to integrate with other plant equipment.
+                  <strong>• Suitable for any site:</strong> Certified for both hazardous and non-hazardous areas due to its non-electrical operation and robust construction.
                 </li>
                 <li>
-                  <strong>• Streamlined design: </strong> The LV {`Titanium’s`} drive module has been purpose-designed to match the motor, producing a sleek unit that complements any equipment or plant environment.
+                  <strong>• Clean, modular design:</strong> A sleek, integrated system that requires no external chillers or bulky add-ons — it fits effortlessly into any safety infrastructure.
                 </li>
               </ul>
             </div>
 
           </div>
 
-          <Image src="/images/abb/products/vsd-cornerstonepage-separator-002-1.png"
+          <Image src="/images/sa/image (1).png"
             alt="line graphic right to left"
             width={600}
             height={400}
             className="max-w-5xl h-auto mx-auto"
           />
 
-          <div className="w-16 h-2 bg-red-500 mt-16 mb-6"></div>
+          <div className="w-16 h-2 bg-brand-blue-400 mt-16 mb-6"></div>
           <h2 className="text-5xl font-semibold text-gray-800 mb-14">
-           Performance range
+            Performance range
           </h2>
 
-            <div className="max-w-4xl">
-              <h3 className="text-sm font-semibold text-gray-700 mb-2">
-                ABB General performance motor specification
-              </h3>
-              
-              <div className="bg-white text-sm mb-28">
-                <table className="w-full">
-                  <tbody>
-                    <tr className="border-b border-gray-200">
-                      <td className="py-2 pr-8 text-gray-600 font-normal">Frame sizes</td>
-                      <td className="py-2 text-gray-600 font-normal">71 - 160</td>
-                    </tr>
-                    <tr className="border-b border-gray-200">
-                      <td className="py-2 pr-8 text-gray-600 font-normal">Motor type</td>
-                      <td className="py-2 text-gray-600 font-normal">Permanent magnet</td>
-                    </tr>
-                    <tr className="border-b border-gray-200">
-                      <td className="py-2 pr-8 text-gray-600 font-normal">Output power</td>
-                      <td className="py-2 text-gray-600 font-normal">1.5 to 30 kW</td>
-                    </tr>
-                    <tr className="border-b border-gray-200">
-                      <td className="py-2 pr-8 text-gray-600 font-normal">Voltage</td>
-                      <td className="py-2 text-gray-600 font-normal">380-480V (+10/15%)</td>
-                    </tr>
-                    <tr className="border-b border-gray-200">
-                      <td className="py-2 pr-8 text-gray-600 font-normal">Efficiency class</td>
-                      <td className="py-2 text-gray-600 font-normal">IE5</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
+          <div className="max-w-4xl">
+            <h3 className="text-sm font-semibold text-gray-700 mb-2">
+              Smith general performance specification
+            </h3>
+
+            <div className="bg-white text-sm mb-28">
+              <table className="w-full">
+  <tbody>
+    <tr className="border-b border-gray-200">
+      <td className="py-2 pr-8 text-gray-600 font-normal">Maximum operating temperature</td>
+      <td className="py-2 text-gray-600 font-normal">60°C</td>
+    </tr>
+    <tr className="border-b border-gray-200">
+      <td className="py-2 pr-8 text-gray-600 font-normal">Material of construction</td>
+      <td className="py-2 text-gray-600 font-normal">GRP / Stainless Steel (optional)</td>
+    </tr>
+    <tr className="border-b border-gray-200">
+      <td className="py-2 pr-8 text-gray-600 font-normal">Shower flow rate</td>
+      <td className="py-2 text-gray-600 font-normal">76 liters/min</td>
+    </tr>
+    <tr className="border-b border-gray-200">
+      <td className="py-2 pr-8 text-gray-600 font-normal">Eye/face wash flow rate</td>
+      <td className="py-2 text-gray-600 font-normal">12 liters/min</td>
+    </tr>
+    <tr className="border-b border-gray-200">
+      <td className="py-2 pr-8 text-gray-600 font-normal">Tank volume</td>
+      <td className="py-2 text-gray-600 font-normal">1200 or 1500 liters</td>
+    </tr>
+    <tr className="border-b border-gray-200">
+      <td className="py-2 pr-8 text-gray-600 font-normal">Dimensions (H {`×`} W {`×`} D)</td>
+      <td className="py-2 text-gray-600 font-normal">4100 mm {`×`} 1320 mm {`×`} 1320 mm</td>
+    </tr>
+    <tr className="border-b border-gray-200">
+      <td className="py-2 pr-8 text-gray-600 font-normal">Empty weight</td>
+      <td className="py-2 text-gray-600 font-normal">360 kg (including passive cooler)</td>
+    </tr>
+    <tr className="border-b border-gray-200">
+      <td className="py-2 pr-8 text-gray-600 font-normal">Water temperature compliance</td>
+      <td className="py-2 text-gray-600 font-normal">Within ANSI Z358.1 limits</td>
+    </tr>
+  </tbody>
+</table>
             </div>
+          </div>
 
 
         </div>

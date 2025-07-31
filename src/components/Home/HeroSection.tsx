@@ -5,7 +5,10 @@ import { ChevronDown } from 'lucide-react';
 export default function HeroSection() {
   // Array of your video file paths
   const videoSources = [
-    '/videos/ABB com banner_V2.mp4'
+    '/videos/1.mp4',
+    '/videos/2.mp4',
+    '/videos/3.mp4',
+    '/videos/4.mp4'
     // Add more video paths as needed
   ];
 
@@ -117,19 +120,19 @@ export default function HeroSection() {
       {/* Hero content */}
       <div className="relative max-w-4xl" style={{ zIndex: 20 }}>
         {/* Blue accent bar */}
-        <div className="w-16 h-2 bg-red-600 mx-auto mb-6"></div>
+        <div className="w-16 h-2 bg-brand-blue-400 mx-auto mb-6"></div>
         
         <h1 className="text-5xl md:text-6xl font-bold mb-10 text-white drop-shadow-lg">
-          Helping industries outrun leaner and cleaner
+          Enabling safety {`that’s`} reliable and resilient
         </h1>
         <p className="text-xl md:text-3xl max-w-3xl mb-8 text-gray-200 font-light mx-auto drop-shadow-lg">
-          with our technologies in electrification and automation
+          with our expertise in cooling and containment
         </p>
         
         <div className="flex gap-4 justify-center">
           <a
             href="#technology"
-            className="text-md px-6 py-3 bg-red-600 hover:bg-red-700 text-white item-center rounded-full transition-all duration-300 font-normal"
+            className="text-md px-6 py-3 bg-brand-blue-400 hover:bg-brand-blue-600 text-white item-center rounded-full transition-all duration-300 font-normal"
           >
             Discover more
           </a>

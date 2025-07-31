@@ -51,7 +51,7 @@ const ToolsAndServices = () => {
       <div className="max-w-7xl mx-auto px-8 md:px-16 lg:px-24">
         {/* Section Header */}
         <div className="mb-16">
-          <div className="w-16 h-2 bg-red-500 mb-6"></div>
+          <div className="w-16 h-2 bg-brand-blue-400 mb-6"></div>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800">
             Tools and services
           </h2>
@@ -84,8 +84,8 @@ const ToolsAndServices = () => {
                 <svg
                   className={`w-6 h-6 transform transition-all duration-300 ${
                     selectedCard === tool.id 
-                      ? 'rotate-180 text-red-500' 
-                      : 'rotate-0 text-gray-400 hover:text-red-500'
+                      ? 'rotate-180 text-brand-blue-400' 
+                      : 'rotate-0 text-gray-400 hover:text-brand-blue-400'
                   }`}
                   fill="none"
                   stroke="currentColor"

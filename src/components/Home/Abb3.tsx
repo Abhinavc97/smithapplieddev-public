@@ -53,7 +53,7 @@ const NewsCardsGrid = () => {
         
         {/* Section Header */}
         <div className="mb-12 text-center">
-          <div className="w-12 h-2 bg-red-500 mb-6 mx-auto"></div>
+          <div className="w-12 h-2 bg-brand-blue-400 mb-6 mx-auto"></div>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 ">
             Meet our business areas
           </h2>
@@ -63,7 +63,7 @@ const NewsCardsGrid = () => {
             driving innovation and value for customers every day.
             </h3>
             <div className="py-8">
-            <button className=" bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-full font-medium transition-colors">
+            <button className=" bg-brand-blue-400 hover:bg-brand-blue-500 text-white px-8 py-3 rounded-full font-medium transition-colors">
             Learn more
         </button>
         </div>
@@ -71,7 +71,7 @@ const NewsCardsGrid = () => {
         
         {/* Section Header */}
         <div className="mb-12">
-          <div className="w-12 h-2 bg-red-500 mb-6"></div>
+          <div className="w-12 h-2 bg-brand-blue-400 mb-6"></div>
           <h2 className="text-2xl md:text-4xl font-bold text-gray-900 mb-6 ">
             ABB innovations at work
           </h2>

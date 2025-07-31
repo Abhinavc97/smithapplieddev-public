@@ -30,7 +30,7 @@ const ContactSection = () => {
                   Submit your inquiry and we will contact you
                 </p>
                 <Link href="/contact">
-                <button className="bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-full font-medium transition-all duration-300 shadow-md hover:shadow-lg">
+                <button className="bg-brand-blue-400 hover:bg-brand-blue-500 text-white px-8 py-3 rounded-full font-medium transition-all duration-300 shadow-md hover:shadow-lg">
                   Contact us
                 </button>
                 </Link>
@@ -42,9 +42,9 @@ const ContactSection = () => {
                   Find a channel partner
                 </h2>
                 <p className="text-lg font-light text-gray-600 mb-12 leading-relaxed">
-                  Quickly find an ABB channel partner
+                  Quickly find an Smith channel partner
                 </p>
-                <button className="bg-red-500 hover:bg-red-600 text-white px-8 py-3 rounded-full font-medium transition-all duration-300 shadow-md hover:shadow-lg">
+                <button className="bg-brand-blue-400 hover:bg-brand-blue-500 text-white px-8 py-3 rounded-full font-medium transition-all duration-300 shadow-md hover:shadow-lg">
                   Find a channel partner
                 </button>
               </div>
@@ -58,7 +58,7 @@ const ContactSection = () => {
                   href="/contact-center" 
                   className="text-gray-700 underline hover:text-gray-900 transition-colors"
                 >
-                  ABB Contact Center
+                  Smith Contact Center
                 </a>
               </p>
             </div>

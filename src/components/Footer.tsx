@@ -66,9 +66,9 @@ export default function Footer() {
 
   return (
     <footer className="bg-white text-white">
-     <div className="bg-white max-w-2xl w-full p-8 md:p-12">
-      <img src="/images/abb/abb-logo-payoff.svg"
-      className="absolute left-20 w-52 h-auto "
+     <div className="bg-white max-w-2xl w-full p-8 md:p-12 mb-10">
+      <img src="/images/sa/logo_full.png" //"/images/abb/abb-logo-payoff.svg"
+      className="absolute left-20 w-28 h-auto "
       alt=""/>
       </div>
       {/* Main Footer Content */}

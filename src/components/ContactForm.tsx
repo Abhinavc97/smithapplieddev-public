@@ -215,7 +215,7 @@ const ContactForm = () => {
 
   const getFieldClass = (fieldName: string, baseClass: string) => {
     const hasError = isSubmitted && errors[fieldName];
-    const errorClass = hasError ? 'border-red-500 focus:border-red-500' : 'border-gray-300 focus:border-gray-500';
+    const errorClass = hasError ? 'border-red-400 focus:border-red-400' : 'border-gray-300 focus:border-gray-500';
     return `${baseClass} ${errorClass}`;
   };
 
@@ -224,9 +224,9 @@ const ContactForm = () => {
       <div className="max-w-7xl mx-auto px-16">
         {/* Header */}
         <div className="mb-16">
-          <div className="w-8 h-1 bg-red-500 mb-3 text-start"></div>
+          <div className="w-8 h-1 bg-brand-blue-400 mb-3 text-start"></div>
           <h1 className="text-3xl md:text-3xl font-bold text-gray-900 mb-8">
-            Contact ABB
+            Contact Smith
           </h1>
           <h2 className="text-2xl font-semibold text-gray-900 mb-8">
             Contact information
@@ -257,7 +257,7 @@ const ContactForm = () => {
                 First Name*
               </label>
               {isSubmitted && errors.firstName && (
-                <p className="text-red-500 text-sm mt-1">{errors.firstName}</p>
+                <p className="text-red-400 text-sm mt-1">{errors.firstName}</p>
               )}
             </div>
 
@@ -282,7 +282,7 @@ const ContactForm = () => {
                 Last Name*
               </label>
               {isSubmitted && errors.lastName && (
-                <p className="text-red-500 text-sm mt-1">{errors.lastName}</p>
+                <p className="text-red-400 text-sm mt-1">{errors.lastName}</p>
               )}
             </div>
 
@@ -307,7 +307,7 @@ const ContactForm = () => {
                 E-mail*
               </label>
               {isSubmitted && errors.email && (
-                <p className="text-red-500 text-sm mt-1">{errors.email}</p>
+                <p className="text-red-400 text-sm mt-1">{errors.email}</p>
               )}
             </div>
           </div>
@@ -335,7 +335,7 @@ const ContactForm = () => {
                 Company / Organization*
               </label>
               {isSubmitted && errors.company && (
-                <p className="text-red-500 text-sm mt-1">{errors.company}</p>
+                <p className="text-red-400 text-sm mt-1">{errors.company}</p>
               )}
             </div>
             <div className="relative">
@@ -352,7 +352,7 @@ const ContactForm = () => {
                 ))}
               </select>
               {isSubmitted && errors.country && (
-                <p className="text-red-500 text-sm mt-1">{errors.country}</p>
+                <p className="text-red-400 text-sm mt-1">{errors.country}</p>
               )}
             </div>
           </div>
@@ -373,7 +373,7 @@ const ContactForm = () => {
                 ))}
               </select>
               {isSubmitted && errors.state && (
-                <p className="text-red-500 text-sm mt-1">{errors.state}</p>
+                <p className="text-red-400 text-sm mt-1">{errors.state}</p>
               )}
             </div>
             <div className="relative">
@@ -396,7 +396,7 @@ const ContactForm = () => {
                 ZIP code*
               </label>
               {isSubmitted && errors.zipCode && (
-                <p className="text-red-500 text-sm mt-1">{errors.zipCode}</p>
+                <p className="text-red-400 text-sm mt-1">{errors.zipCode}</p>
               )}
             </div>
           </div>
@@ -429,7 +429,7 @@ const ContactForm = () => {
                 </div>
               </div>
               {isSubmitted && errors.phone && (
-                <p className="text-red-500 text-sm mt-1">{errors.phone}</p>
+                <p className="text-red-400 text-sm mt-1">{errors.phone}</p>
               )}
             </div>
             <span className="text-sm text-gray-500 ml-7">Eg. 44 7911123456 (Start with international dialing code)</span>
@@ -454,7 +454,7 @@ const ContactForm = () => {
                   ))}
                 </select>
                 {isSubmitted && errors.inquiryType && (
-                  <p className="text-red-500 text-sm mt-1">{errors.inquiryType}</p>
+                  <p className="text-red-400 text-sm mt-1">{errors.inquiryType}</p>
                 )}
               </div>
               <div>
@@ -471,7 +471,7 @@ const ContactForm = () => {
                   ))}
                 </select>
                 {isSubmitted && errors.inquiryConcerns && (
-                  <p className="text-red-500 text-sm mt-1">{errors.inquiryConcerns}</p>
+                  <p className="text-red-400 text-sm mt-1">{errors.inquiryConcerns}</p>
                 )}
               </div>
             </div>
@@ -497,7 +497,7 @@ const ContactForm = () => {
                 Message*
               </label>
               {isSubmitted && errors.message && (
-                <p className="text-red-500 text-sm mt-1">{errors.message}</p>
+                <p className="text-red-400 text-sm mt-1">{errors.message}</p>
               )}
             </div>
           </div>
@@ -506,7 +506,7 @@ const ContactForm = () => {
           <div className="bg-white p-6">
             <div className="text-md font-normal text-gray-800 space-y-4">
               <p>
-                ABB Asea Brown Boveri Ltd and its <span className="text-red-600">subsidiary companies</span> are responsible for your personal data. For applicable data protection law, the controller of your data will be the ABB affiliate which is providing services or communicating to you. Each such entity is regarded as an independent controller of your personal data, and this notice applies to all such companies.
+                ABB Asea Brown Boveri Ltd and its <span className="text-brand-blue-500">subsidiary companies</span> are responsible for your personal data. For applicable data protection law, the controller of your data will be the ABB affiliate which is providing services or communicating to you. Each such entity is regarded as an independent controller of your personal data, and this notice applies to all such companies.
               </p>
               
               {showPrivacyDetails && (
@@ -527,7 +527,7 @@ const ContactForm = () => {
               
               <p>
                 For more details about how we use personal data and on data privacy rights, please visit our full{' '}
-                <span className="text-red-600 cursor-pointer">Privacy Notice</span>.
+                <span className="text-brand-blue-500 cursor-pointer">Privacy Notice</span>.
               </p>
             </div>
             
@@ -552,7 +552,7 @@ const ContactForm = () => {
                   name="consent"
                   checked={formData.consent}
                   onChange={handleInputChange}
-                  className="mt-1 h-4 w-4 text-red-600 border-gray-300 rounded focus:ring-red-500"
+                  className="mt-1 h-4 w-4 text-brand-blue-500 border-gray-300 rounded focus:ring-brand-blue-400"
                 />
                 <span className="text-md text-gray-700">
                   I consent to receive offers and news on products, services and events from ABB in accordance with ABB&apos;s Privacy Policy
@@ -594,7 +594,7 @@ const ContactForm = () => {
                   <button
                     type="button"
                     onClick={generateMathQuestion}
-                    className="ml-1 text-red-600 hover:text-red-700 text-xs underline"
+                    className="ml-1 text-brand-blue-500 hover:text-brand-blue-600 text-xs underline"
                     >
                     Try Another
                   </button>
@@ -605,7 +605,7 @@ const ContactForm = () => {
                 
               </div>
               {isSubmitted && errors.mathCaptcha && (
-                <p className="text-red-500 text-sm mt-1">{errors.mathCaptcha}</p>
+                <p className="text-red-400 text-sm mt-1">{errors.mathCaptcha}</p>
               )}
               
             </div>
@@ -616,7 +616,7 @@ const ContactForm = () => {
             <button
               type="button"
               onClick={handleSubmit}
-              className="bg-red-600 hover:bg-red-700 text-white px-12 py-4 rounded-full text-lg font-medium tracking-wider transition-colors"
+              className="bg-brand-blue-500 hover:bg-brand-blue-600 text-white px-12 py-4 rounded-full text-lg font-medium tracking-wider transition-colors"
             >
               Submit
             </button>

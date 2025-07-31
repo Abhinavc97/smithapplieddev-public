@@ -18,7 +18,7 @@ const OverlappingContentSection = () => {
         {/* Central Content Box */}
         <div className="bg-white max-w-2xl w-full p-8 md:p-12">
           {/* Red Accent Line */}
-          <div className="w-12 h-1 bg-red-500 mb-6"></div>
+          <div className="w-12 h-1 bg-brand-blue-400 mb-6"></div>
           
           {/* Heading */}
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-8">
@@ -38,7 +38,7 @@ const OverlappingContentSection = () => {
           
           {/* Button Container - Right Aligned */}
           <div className="flex justify-end">
-            <button className="bg-red-500 hover:bg-red-600 border-2 border-red-600 hover:border-red-700 text-white px-6 py-2 rounded-full font-medium transition-all duration-300 ">
+            <button className="bg-brand-blue-400 hover:bg-brand-blue-500 border-2 border-brand-blue-400 hover:border-brand-blue-500 text-white px-6 py-2 rounded-full font-medium transition-all duration-300 ">
               Learn more
             </button>
           </div>
@@ -59,7 +59,7 @@ const OverlappingContentSection = () => {
         {/* Central Content Box */}
         <div className="bg-white max-w-2xl w-full p-8 md:p-12">
           {/* Red Accent Line */}
-          <div className="w-12 h-1 bg-red-500 mb-6"></div>
+          <div className="w-12 h-1 bg-brand-blue-400 mb-6"></div>
           
           {/* Heading */}
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-8">
@@ -73,7 +73,7 @@ const OverlappingContentSection = () => {
           
           {/* Button Container - Right Aligned */}
           <div className="flex justify-end">
-            <button className="bg-red-500 hover:bg-red-600 border-2 border-red-600 hover:border-red-700 text-white px-6 py-2 rounded-full font-medium transition-all duration-300 ">
+            <button className="bg-brand-blue-400 hover:bg-brand-blue-500 border-2 border-brand-blue-400 hover:border-brand-blue-500 text-white px-6 py-2 rounded-full font-medium transition-all duration-300 ">
               Learn more
             </button>
           </div>

@@ -6,50 +6,50 @@ const products = [
   {
     id: 1,
     image: "/images/abb/products/modular-induction-motor-image---smallc4f8a8f3c1f463c09537ff0000433538.jpg",
-    title: "High voltage induction motors",
-    link: "/news/q2-2025-results"
+    title: "Passive Cooled Emergency Shower",
+    link: "/products/productpage"
   },
   {
     id: 2,
     image: "/images/abb/products/iec-lv.jpg",
     title: "IEC Low voltage motors",
-    link: "/news/royal-caribbean-agreement"
+    link: "/products/productpage"
   },
   {
     id: 3,
     image: "/images/abb/products/nema-thumbnail.jpg",
     title: "NEMA Low voltage motors",
-    link: "/news/china-robotics-leadership"
+    link: "/products/productpage"
   },
   {
     id: 4,
     image: "/images/abb/products/generators.jpg",
     title: "Generators",
-    link: "/news/q2-2025-results"
+    link: "/products/productpage"
   },
   {
     id: 5,
     image: "/images/abb/products/synchronous-condensers282f94f3c1f463c09537ff0000433538.jpg",
     title: "Synchronous condensers",
-    link: "/news/royal-caribbean-agreement"
+    link: "/products/productpage"
   },
   {
     id: 6,
     image: "/images/abb/products/synchronous-motors-water-irrigation-1-1-(2).jpg",
     title: "Synchronous motors",
-    link: "/news/china-robotics-leadership"
+    link: "/products/productpage"
   },
   {
     id: 7,
     image: "/images/abb/products/abb-mv-titanium-2.png",
     title: "MV Titanium",
-    link: "/news/q2-2025-results"
+    link: "/products/productpage"
   },
   {
     id: 8,
     image: "/images/abb/products/f_00000029.jpg",
     title: "IMD - ABB Integrated Motor Drives",
-    link: "/news/royal-caribbean-agreement"
+    link: "/products/productpage"
   },
   {
     id: 9,
@@ -144,7 +144,7 @@ const AbbProduct2 = () => {
 
         {/* Section Header */}
         <div className="max-w-5xl mb-12">
-          <div className="w-12 h-2 bg-red-500 mt-16 mb-6"></div>
+          <div className="w-12 h-2 bg-brand-blue-400 mt-16 mb-6"></div>
           <h2 className="text-3xl md:text-5xl font-bold text-gray-800 mb-5">
             Product portfolio
           </h2>
@@ -181,7 +181,7 @@ const AbbProduct2 = () => {
 
          {/* Section Header */}
         <div className="max-w-5xl mb-12">
-          <div className="w-12 h-2 bg-red-500 mt-16 mb-6"></div>
+          <div className="w-12 h-2 bg-brand-blue-400 mt-16 mb-6"></div>
           <h2 className="text-3xl md:text-5xl font-bold text-gray-800 mb-3">
             Industries served
           </h2>
