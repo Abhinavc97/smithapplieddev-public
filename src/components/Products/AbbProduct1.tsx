@@ -38,7 +38,7 @@ const AbbProduct1 = () => {
                                 <strong>• Compliance Without Compromise:</strong> Fully ANSI and OSHA compliant, delivering safe water temperatures even in the harshest environments.
                             </li>
                             <li>
-                                <strong>• Scalable Safety Solutions:</strong> Whether it's a remote facility or a large industrial site, our modular systems adapt to your safety needs with ease.
+                                <strong>• Scalable Safety Solutions:</strong> Whether {`it's`} a remote facility or a large industrial site, our modular systems adapt to your safety needs with ease.
                             </li>
                         </ul>
                     </div>
