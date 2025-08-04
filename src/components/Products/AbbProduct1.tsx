@@ -12,7 +12,7 @@ const AbbProduct1 = () => {
                 <div className="max-w-5xl mb-4">
                     <div className="w-16 h-2 bg-brand-blue-400 mt-16 mb-6"></div>
                     <h2 className="text-4xl md:text-6xl font-bold text-gray-800 mb-14">
-                        Emergency Tank Showers
+                        Safety Showers
                     </h2>
                     <h3 className="text-4xl font-semibold text-gray-800 mb-14">
                         Transforming safety with precision-engineered tanks and passive cooling innovation
@@ -21,7 +21,7 @@ const AbbProduct1 = () => {
                     <div className="text-base font-light text-gray-800 mb-10">
 
                         <p className="mb-6 text-black">
-                            Welcome to Smith Applied Solutions, your trusted source for next-generation emergency tank showers engineered for performance and resilience. Our passive and hybrid-cooled systems are built to operate flawlessly in extreme conditions—without relying on external power—making safety more reliable, sustainable, and future-ready.
+                            Welcome to Smith Applied Solutions, your trusted source for next-generation safety showers engineered for performance and resilience. Our passive and hybrid-cooled systems are built to operate flawlessly in extreme conditions—without relying on external power—making safety more reliable, sustainable, and future-ready.
                         </p>
 
                         <ul className="list-none space-y-1">
