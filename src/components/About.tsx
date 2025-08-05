@@ -4,8 +4,6 @@ import Image from 'next/image';
 import React, { useState } from 'react';
 
 const About = () => {
-    const [isVideoPlaying, setIsVideoPlaying] = useState(false);
-    const videoId = "YNrvyRLBS2Y"; // Replace with your YouTube video ID
 
     // Business Areas Data Array
     const businessAreas = [
@@ -186,7 +184,7 @@ const About = () => {
                         {/* Quote Content - Right Side */}
                         <div className="flex-1 text-center lg:text-left">
                             <blockquote className="text-2xl font-bold text-gray-700 leading-relaxed mb-8 ml-20 -mr-20">
-                                "Our team actively seeks ways to reduce our carbon footprint and minimize environmental impact in the design and development of our solutions."
+                                {`"`}Our team actively seeks ways to reduce our carbon footprint and minimize environmental impact in the design and development of our solutions.{`"`}
                             </blockquote>
 
                             <cite className="text-2xl text-gray-600 font-light not-italic ml-20 -mr-20">
@@ -202,7 +200,7 @@ const About = () => {
                     <p className="text-2xl font-light text-gray-800 mb-14">
                         As a USA-based start-up, we at Smith Applied understand the unique challenges posed by climate change.
                         Our journey began with the simple yet profound idea of providing an eco-friendly solution to cool the safety
-                        tank showers without electricity, especially in challenging environments like the Middle East's hot climate.
+                        tank showers without electricity, especially in challenging environments like the Middle {`East's`} hot climate.
                         We draw inspiration from nature and apply ingenious engineering to deliver this greener alternatives.
                     </p>
 
